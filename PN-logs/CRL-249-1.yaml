@@ -1,0 +1,25 @@
+format: 1
+org: CRL
+pn: '249-1'
+revision: A
+released_revision: ''
+name: Avinoics sled
+description: Avinoics sled.SLDPRT
+status: in_work
+cots: false
+imported: true
+import_path: C:\Users\joshy\Desktop\Av bay\Avinoics sled.SLDPRT
+created_by: Joshua Brighton
+created_by_id: joshbrighton05
+created_at: '2026-12-02T23:25:54Z'
+approvals: []
+configurations:
+  A:
+    own: []
+    named: Avinoics sled
+history:
+- event: created
+  by: Joshua Brighton
+  at: '2026-12-02T23:25:54Z'
+  revision: A
+  by_id: joshbrighton05
