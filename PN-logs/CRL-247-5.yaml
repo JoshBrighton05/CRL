@@ -13,13 +13,69 @@ created_by: Joshua Brighton
 created_by_id: joshbrighton05
 created_at: '2026-12-02T23:25:54Z'
 approvals: []
+references:
+  A:
+  - CRL-248-1_A
+  - CRL-249-1_A
+  - CRL-250-1_A
+  - CRL-251-1_A
+  - CRL-252-1_A
+quantities:
+  A:
+    CRL-248-1_A: 1
+    CRL-249-1_A: 1
+    CRL-250-1_A: 2
+    CRL-251-1_A: 1
+    CRL-252-1_A: 2
+other_files:
+  A:
+  - file: C:\Users\joshy\AppData\Local\Temp\swx17916\IC~~\18076-SEB-M6-170-A4.stp.SLDPRT
+    toolbox: false
+  - file: C:\Users\joshy\AppData\Local\Temp\swx17916\IC~~\7911-HPN-M6-A4.stp.SLDPRT
+    toolbox: false
+  - file: C:\Users\joshy\AppData\Local\Temp\swx17916\IC~~\CATS-Vega.step.SLDPRT
+    toolbox: false
+  - file: C:\Users\joshy\AppData\Local\Temp\swx17916\IC~~\GPS Tracker v15.step.SLDASM
+    toolbox: false
 configurations:
   A:
-    own: []
+    own:
+    - name: av bay assem
+      id: 0
     named: av bay assem
+    uses:
+      CRL-248-1_A:
+      - av bay sheath
+      CRL-249-1_A:
+      - Avinoics sled
+      CRL-250-1_A:
+      - avionics bulkhead
+      CRL-251-1_A:
+      - EasyMini Altimeter
+      CRL-252-1_A:
+      - jb zq 4321-2006 33
 history:
 - event: created
   by: Joshua Brighton
   at: '2026-12-02T23:25:54Z'
   revision: A
   by_id: joshbrighton05
+- event: references_updated
+  by: Joshua Brighton
+  at: '2026-12-02T23:26:54Z'
+  revision: A
+  by_id: joshbrighton05
+  references:
+    A:
+    - CRL-248-1_A
+    - CRL-249-1_A
+    - CRL-250-1_A
+    - CRL-251-1_A
+    - CRL-252-1_A
+  quantities:
+    A:
+      CRL-248-1_A: 1
+      CRL-249-1_A: 1
+      CRL-250-1_A: 2
+      CRL-251-1_A: 1
+      CRL-252-1_A: 2
