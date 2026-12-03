@@ -149,3 +149,18 @@ history:
   files:
   - cad/CRL-103-1_A.SLDASM
   comment: Update
+- event: checked_out
+  by: Ethan Hughes
+  at: '2026-12-01T21:03:54Z'
+  revision: A
+  by_id: ethan-hughes
+  files:
+  - cad/CRL-103-1_A.SLDASM
+- event: checked_in
+  by: Ethan Hughes
+  at: '2026-12-03T10:22:56Z'
+  revision: A
+  by_id: ethan-hughes
+  files:
+  - cad/CRL-103-1_A.SLDASM
+  comment: Update
