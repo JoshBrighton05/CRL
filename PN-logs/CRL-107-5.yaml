@@ -1,0 +1,20 @@
+format: 1
+org: CRL
+pn: '107-5'
+revision: A
+released_revision: ''
+name: Full Rocket Assembly
+description: ''
+status: in_work
+cots: false
+imported: false
+created_by: Ethan Hughes
+created_by_id: ethan-hughes
+created_at: '2026-12-04T08:41:33Z'
+approvals: []
+history:
+- event: created
+  by: Ethan Hughes
+  at: '2026-12-04T08:41:33Z'
+  revision: A
+  by_id: ethan-hughes
