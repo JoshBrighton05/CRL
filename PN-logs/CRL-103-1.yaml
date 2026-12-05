@@ -196,3 +196,18 @@ history:
   files:
   - cad/CRL-103-1_A.SLDASM
   comment: Update
+- event: checked_out
+  by: Joshua Brighton
+  at: '2026-12-05T15:36:03Z'
+  revision: A
+  by_id: joshbrighton05
+  files:
+  - cad/CRL-103-1_A.SLDASM
+  - cad/CRL-103-1_A.SLDPRT
+- event: checked_in
+  by: Joshua Brighton
+  at: '2026-12-05T15:36:55Z'
+  revision: A
+  by_id: joshbrighton05
+  files: []
+  comment: Update
