@@ -12,8 +12,26 @@ created_by: Ethan Hughes
 created_by_id: ethan-hughes
 created_at: '2026-12-04T08:41:33Z'
 approvals: []
-references_outdated:
-- A
+references:
+  A:
+  - CRL-103-1_A
+  - CRL-106-5_A
+  - CRL-247-5_A
+other_files:
+  A: []
+configurations:
+  A:
+    own:
+    - name: Full Rocket Assembly
+      id: 0
+    named: Full Rocket Assembly
+    uses:
+      CRL-103-1_A:
+      - Fins and engine mounting
+      CRL-106-5_A:
+      - Default
+      CRL-247-5_A:
+      - av bay assem
 history:
 - event: created
   by: Ethan Hughes
@@ -63,3 +81,22 @@ history:
   by_id: joshbrighton05
   files: []
   comment: Update
+- event: checked_out
+  by: Yusif Algurair
+  at: '2026-12-15T17:01:24Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-107-5_A.SLDASM
+- event: checked_in
+  by: Yusif Algurair
+  at: '2026-12-15T17:14:31Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-107-5_A.SLDASM
+  comment: Replaced STEP injector and chamber with CRL-108-1 and CRL-216-1
+  references:
+  - CRL-103-1_A
+  - CRL-106-5_A
+  - CRL-247-5_A
