@@ -12,8 +12,50 @@ created_by: Ethan Hughes
 created_by_id: ethan-hughes
 created_at: '2026-11-07T22:38:16Z'
 approvals: []
-references_outdated:
-- A
+references:
+  A:
+  - CRL-104-1_A
+  - CRL-105-1_A
+  - CRL-108-1_A
+  - CRL-109-1_A
+  - CRL-110-1_A
+  - CRL-111-1_A
+  - CRL-112-1_A
+  - CRL-216-1_A
+quantities:
+  A:
+    CRL-104-1_A: 1
+    CRL-105-1_A: 1
+    CRL-108-1_A: 1
+    CRL-109-1_A: 1
+    CRL-110-1_A: 1
+    CRL-111-1_A: 1
+    CRL-112-1_A: 1
+    CRL-216-1_A: 1
+other_files:
+  A: []
+configurations:
+  A:
+    own:
+    - name: Fins and engine mounting
+      id: 0
+    uses:
+      CRL-104-1_A:
+      - Default
+      CRL-105-1_A:
+      - Default
+      CRL-108-1_A:
+      - Default
+      CRL-109-1_A:
+      - Default
+      CRL-110-1_A:
+      - Default
+      CRL-111-1_A:
+      - Default
+      CRL-112-1_A:
+      - Default
+      CRL-216-1_A:
+      - Final Draig Chamber
 history:
 - event: created
   by: Ethan Hughes
@@ -211,3 +253,37 @@ history:
   by_id: joshbrighton05
   files: []
   comment: Update
+- event: checked_out
+  by: Yusif Algurair
+  at: '2026-12-15T17:01:24Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-103-1_A.SLDASM
+  - cad/CRL-103-1_A.SLDPRT
+- event: checked_in
+  by: Yusif Algurair
+  at: '2026-12-15T17:30:29Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-103-1_A.SLDASM
+  comment: Saved virtual parts out as CRL-109 to 112; injector and chamber now CRL-108-1 and CRL-216-1
+  references:
+  - CRL-104-1_A
+  - CRL-105-1_A
+  - CRL-108-1_A
+  - CRL-109-1_A
+  - CRL-110-1_A
+  - CRL-111-1_A
+  - CRL-112-1_A
+  - CRL-216-1_A
+  quantities:
+    CRL-104-1_A: 1
+    CRL-105-1_A: 1
+    CRL-108-1_A: 1
+    CRL-109-1_A: 1
+    CRL-110-1_A: 1
+    CRL-111-1_A: 1
+    CRL-112-1_A: 1
+    CRL-216-1_A: 1
