@@ -1,0 +1,20 @@
+format: 1
+org: CRL
+pn: '112-1'
+revision: A
+released_revision: ''
+name: Top ring
+description: Saved out of CRL-103-1 (was virtual Part7)
+status: in_work
+cots: false
+imported: false
+created_by: Yusif Algurair
+created_by_id: yusif-algurair
+created_at: '2026-12-15T17:28:21Z'
+approvals: []
+history:
+- event: created
+  by: Yusif Algurair
+  at: '2026-12-15T17:28:21Z'
+  revision: A
+  by_id: yusif-algurair
