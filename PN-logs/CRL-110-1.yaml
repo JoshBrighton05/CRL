@@ -12,9 +12,32 @@ created_by: Yusif Algurair
 created_by_id: yusif-algurair
 created_at: '2026-12-15T17:27:14Z'
 approvals: []
+configurations:
+  A:
+    own:
+    - name: Engine mount strut
+      id: 0
+    named: Engine mount strut
+materials:
+  A: Steel
 history:
 - event: created
   by: Yusif Algurair
   at: '2026-12-15T17:27:14Z'
   revision: A
   by_id: yusif-algurair
+- event: checked_out
+  by: Yusif Algurair
+  at: '2026-12-15T17:27:23Z'
+  revision: A
+  by_id: yusif-algurair
+  files: []
+- event: checked_in
+  by: Yusif Algurair
+  at: '2026-12-15T17:30:30Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-110-1_A.SLDPRT
+  comment: Saved virtual parts out as CRL-109 to 112; injector and chamber now CRL-108-1 and CRL-216-1
+  material: Steel
