@@ -1,0 +1,20 @@
+format: 1
+org: CRL
+pn: '108-1'
+revision: A
+released_revision: ''
+name: Final Draig Injector
+description: ''
+status: in_work
+cots: false
+imported: false
+created_by: Yusif Algurair
+created_by_id: yusif-algurair
+created_at: '2026-12-15T16:46:52Z'
+approvals: []
+history:
+- event: created
+  by: Yusif Algurair
+  at: '2026-12-15T16:46:52Z'
+  revision: A
+  by_id: yusif-algurair
