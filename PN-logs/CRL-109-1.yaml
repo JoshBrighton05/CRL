@@ -12,9 +12,32 @@ created_by: Yusif Algurair
 created_by_id: yusif-algurair
 created_at: '2026-12-15T17:24:10Z'
 approvals: []
+configurations:
+  A:
+    own:
+    - name: Engine centering rings
+      id: 0
+    named: Engine centering rings
+materials:
+  A: Steel
 history:
 - event: created
   by: Yusif Algurair
   at: '2026-12-15T17:24:10Z'
   revision: A
   by_id: yusif-algurair
+- event: checked_out
+  by: Yusif Algurair
+  at: '2026-12-15T17:24:19Z'
+  revision: A
+  by_id: yusif-algurair
+  files: []
+- event: checked_in
+  by: Yusif Algurair
+  at: '2026-12-15T17:30:29Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-109-1_A.SLDPRT
+  comment: Saved virtual parts out as CRL-109 to 112; injector and chamber now CRL-108-1 and CRL-216-1
+  material: Steel
