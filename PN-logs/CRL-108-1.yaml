@@ -12,9 +12,31 @@ created_by: Yusif Algurair
 created_by_id: yusif-algurair
 created_at: '2026-12-15T16:46:52Z'
 approvals: []
+configurations:
+  A:
+    own:
+    - name: Default
+      id: 0
+materials:
+  A: Alumina
 history:
 - event: created
   by: Yusif Algurair
   at: '2026-12-15T16:46:52Z'
   revision: A
   by_id: yusif-algurair
+- event: checked_out
+  by: Yusif Algurair
+  at: '2026-12-15T16:47:03Z'
+  revision: A
+  by_id: yusif-algurair
+  files: []
+- event: checked_in
+  by: Yusif Algurair
+  at: '2026-12-15T16:53:11Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-108-1_A.SLDPRT
+  comment: Update
+  material: Alumina
