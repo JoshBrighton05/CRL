@@ -12,9 +12,32 @@ created_by: Yusif Algurair
 created_by_id: yusif-algurair
 created_at: '2026-12-15T17:28:21Z'
 approvals: []
+configurations:
+  A:
+    own:
+    - name: Top ring
+      id: 0
+    named: Top ring
+materials:
+  A: Steel
 history:
 - event: created
   by: Yusif Algurair
   at: '2026-12-15T17:28:21Z'
   revision: A
   by_id: yusif-algurair
+- event: checked_out
+  by: Yusif Algurair
+  at: '2026-12-15T17:28:31Z'
+  revision: A
+  by_id: yusif-algurair
+  files: []
+- event: checked_in
+  by: Yusif Algurair
+  at: '2026-12-15T17:30:32Z'
+  revision: A
+  by_id: yusif-algurair
+  files:
+  - cad/CRL-112-1_A.SLDPRT
+  comment: Saved virtual parts out as CRL-109 to 112; injector and chamber now CRL-108-1 and CRL-216-1
+  material: Steel
