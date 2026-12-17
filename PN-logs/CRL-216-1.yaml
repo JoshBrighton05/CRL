@@ -123,3 +123,18 @@ history:
   files:
   - cad/CRL-216-1_A.SLDPRT
   comment: no chnages
+- event: checked_out
+  by: patryktomaszjeszke-cpu
+  at: '2026-11-21T14:45:32Z'
+  revision: A
+  by_id: patryktomaszjezke-cpu
+  files:
+  - cad/CRL-216-1_A.SLDPRT
+- event: checked_in
+  by: patryktomaszjeszke-cpu
+  at: '2026-12-17T10:08:37Z'
+  revision: A
+  by_id: patryktomaszjezke-cpu
+  files:
+  - cad/CRL-216-1_A.SLDPRT
+  comment: none
