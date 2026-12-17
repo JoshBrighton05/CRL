@@ -262,3 +262,17 @@ history:
   by_id: ethan-hughes
   files: []
   comment: Update
+- event: checked_out
+  by: Ben Lidder
+  at: '2026-12-17T19:13:35Z'
+  revision: A
+  by_id: ben-lidder
+  files:
+  - cad/CRL-241-1_A.SLDPRT
+- event: checked_in
+  by: Ben Lidder
+  at: '2026-12-17T20:29:21Z'
+  revision: A
+  by_id: ben-lidder
+  files: []
+  comment: Update
