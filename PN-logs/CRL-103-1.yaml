@@ -287,3 +287,18 @@ history:
     CRL-111-1_A: 1
     CRL-112-1_A: 1
     CRL-216-1_A: 1
+- event: checked_out
+  by: Ethan Hughes
+  at: '2026-12-31T04:46:13Z'
+  revision: A
+  by_id: ethan-hughes
+  files:
+  - cad/CRL-103-1_A.SLDASM
+  - cad/CRL-103-1_A.SLDPRT
+- event: checked_in
+  by: Ethan Hughes
+  at: '2026-12-31T04:47:42Z'
+  revision: A
+  by_id: ethan-hughes
+  files: []
+  comment: Update
